@@ -1,0 +1,24 @@
+# Node / Electron PC app
+pc/node_modules/
+pc/dist-main/
+pc/dist-renderer/
+pc/release/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/.idea/
+*.iml
+*.jks
+*.keystore
+*.vault
+studybuddy-state.json
+*.zip
+StudyBuddy-GitHub-Upload/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
