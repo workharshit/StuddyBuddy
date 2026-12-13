@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyBuddy</string>
+    <string name="notification_listener_label">StudyBuddy Notification Bridge</string>
+    <string name="accessibility_service_label">StudyBuddy App Focus Blocker</string>
+    <string name="accessibility_service_description">Detects blocklisted apps and in-app short video feeds (Instagram Reels, YouTube Shorts, Snapchat Spotlight) to keep you focused. Runs 100% locally with zero data collection.</string>
+</resources>

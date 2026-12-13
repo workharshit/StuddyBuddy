@@ -1,0 +1,20 @@
+{
+  "alicePrivateKeyB64": "dwdtCnMYpX08FsFyUbJmRd9ML4frwJkqsXf7pR25LCo=",
+  "alicePublicKeyB64": "hSDwCYkwp1R0i33ctD73Wg2/Og0mOBr066SpjqqbTmo=",
+  "bobPrivateKeyB64": "XasIfmJKikt54X+Lg4AO5m87sSkmGLb9HC+LJ/+I4Os=",
+  "bobPublicKeyB64": "3p7bfXt9wbTTW2HC7OQ1Nz+DQ8hbeGdNrfx+FG+IK08=",
+  "sharedSecretB64": "Sl2dW6TOLeFyjjv0gDUPJeB+IclH0Z4zdvCbPB4WF0I=",
+  "aesKeyB64": "mr1OSgBhC8obZZG8MOIYN7R5bUt24pzM68Mtx8Ii5+Q=",
+  "pairingMacKeyB64": "PE7X12QiuimD6+cIJrdQv7hlgNC+/+rtMPtkDJBV0MU=",
+  "frame": {
+    "v": 1,
+    "type": "ENC",
+    "senderId": "phone-test-01",
+    "sessionId": "sess-deadbeef01",
+    "counter": 1,
+    "ts": 1765630000000,
+    "nonce": "AAECAwQFBgcICQoL",
+    "ciphertext": "3ZFvl9BfthFuea0/o4bVFSbJvr+jwBm7l30G/Le8/MGtL6Pe8swjBEfj7pSTWvB473NPV215RGo/FeoYpGxtdc7PcW9lenQ="
+  },
+  "expectedPlaintext": "{\"type\":\"TEST_ALERT\",\"message\":\"Hello from StudyBuddy\"}"
+}

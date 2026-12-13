@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Local LAN ws:// transport is E2E encrypted at the application layer via AES-256-GCM -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
